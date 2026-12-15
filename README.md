@@ -9,7 +9,11 @@ The current version should work with any fairly recent Immich version, but it ha
 
 ## Configuration
 
-Besides few standard configuration options (such as Immich URL and API key), the main configuration is a json file, describing the albums to be maintained - the name of the album and the search query to be used to populate the album. Here is an example showcasing all configuration features:
+Besides few standard configuration options (such as Immich URL and API key), the main configuration is a json file, describing the albums to be maintained - the name of the album and the search query to be used to populate the album. The following API key permissions are required: 
+
+asset.read, album.read, album.create, albumAsset.create, person.read, tag.read
+
+Here is an example showcasing all configuration features:
 
 ```json
 [
