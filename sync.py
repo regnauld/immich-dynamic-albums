@@ -318,7 +318,9 @@ def sync_albums(args):
     immich = Immich(args.immich_url, args.immich_api_key)
 
     # print version
-    immich_version = Version(**immich.version())
+    v = immich.version()
+    immich_version = Version(v["major"], v["minor"], v["patch"])
+
     print(f"Immich version: {immich_version}")
 
     min_supported_version = Version(1, 127, 0)
